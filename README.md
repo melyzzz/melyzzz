@@ -1,7 +1,12 @@
+<h1 align="center">Mélissa Derguini</h1>
+
 <p align="center">
-<a href="https://github.com/melyzzz"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=M%C3%A9lissa%20Derguini&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Data%20Science%20%26%20ML%20%C2%B7%20ST-GNN%20%C2%B7%20Neuro-AI&descSize=22&descAlignY=64" width="100%" alt="Mélissa Derguini, Data Science et ML" /></a>
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+ML+projects+from+scratch.;%3E+spatio-temporal+graph+neural+networks.;%3E+heading+toward+neuro-AI." width="100%" alt="Building ML projects, ST-GNN, neuro-AI" />
+<img src="https://img.shields.io/badge/Data_Science_%26_ML-A21517?style=for-the-badge" alt="Data Science et ML" />
+<img src="https://img.shields.io/badge/ST--GNN-A21517?style=for-the-badge" alt="ST-GNN" />
+<img src="https://img.shields.io/badge/Neuro--AI-A21517?style=for-the-badge" alt="Neuro-AI" />
 </p>
+
+<p align="center"><i>building ML projects from scratch · spatio-temporal graph neural networks · heading toward neuro-AI</i></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/95.4%25-NeuroScan_accuracy-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="NeuroScan accuracy 95.4%" />
@@ -13,10 +18,10 @@
 
 ```python
 me = {
-    "does":     "machine learning & data science, from research to deployed apps",
+    "does":     "ML & data science, research to deployed apps",
     "based":    "Île-de-France, France",
-    "was":      "data intern @ Entreprise Portuaire de Béjaïa",
-    "degree":   "M2 Data Science (Univ. A. Mira, Béjaïa) · Mastère IA & Data, EPSI Paris",
+    "was":      "data intern @ Port of Béjaïa",
+    "degree":   "M2 Data Science · Mastère IA, EPSI Paris",
     "learning": "transformers, neuro-AI, German",
     "speaks":   ["Français", "English", "العربية"],
 }
@@ -80,9 +85,15 @@ me = {
 ## 🧰 stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,pandas,numpy,fastapi,postgres,docker,git,github,vscode&perline=11&theme=dark" alt="Tech stack" />
+<img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=E5EE4E" alt="Python" />
+<img src="https://img.shields.io/badge/PyTorch-0A0A0A?style=for-the-badge&logo=pytorch&logoColor=E5EE4E" alt="PyTorch" />
+<img src="https://img.shields.io/badge/scikit--learn-0A0A0A?style=for-the-badge&logo=scikitlearn&logoColor=E5EE4E" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-0A0A0A?style=for-the-badge&logo=pandas&logoColor=E5EE4E" alt="pandas" />
+<img src="https://img.shields.io/badge/NumPy-0A0A0A?style=for-the-badge&logo=numpy&logoColor=E5EE4E" alt="NumPy" />
+<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=for-the-badge&logo=fastapi&logoColor=E5EE4E" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=E5EE4E" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Docker-0A0A0A?style=for-the-badge&logo=docker&logoColor=E5EE4E" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-0A0A0A?style=for-the-badge&logo=git&logoColor=E5EE4E" alt="Git" />
 </p>
 
 <p align="center"><b>Working on something cool in ML or neuro-AI? I'd love to hear about it.</b></p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=Mel%26ML&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Mél&ML" /></p>
