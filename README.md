@@ -16,16 +16,12 @@
 
 ## 🧬 about
 
-```python
-me = {
-    "does":     "ML & data science, research to deployed apps",
-    "based":    "Île-de-France, France",
-    "was":      "data intern @ Port of Béjaïa",
-    "degree":   "M2 Data Science · Mastère IA, EPSI Paris",
-    "learning": "transformers, neuro-AI, German",
-    "speaks":   ["Français", "English", "العربية"],
-}
-```
+- **does** · ML & data science, from research to deployed apps
+- **based** · Île-de-France, France
+- **was** · data intern @ Port of Béjaïa
+- **degree** · M2 Data Science · Mastère IA, EPSI Paris
+- **learning** · transformers, neuro-AI, German
+- **speaks** · Français, English, العربية
 
 <details>
 <summary><b>🌱 how I got here. click for the short version</b></summary>
